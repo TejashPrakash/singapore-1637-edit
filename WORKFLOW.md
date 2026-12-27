@@ -24,3 +24,5 @@ the clip order of Zaal's day: out → layover → flight → arrival → city �
 - `singapore_day1_15s.mp4` — final edit (<=15s, vertical 1080x1920)
 - `build_video.py` — the exact reproducible build script
 - `clips/` — Zaal's source clips as downloaded (not redistributed in the public repo)
+
+Rebuild note: first cut used zoompan which froze the hook clip; final cut rebuilt with build2.py (per-segment trim + center-crop 1080x1920 + caption overlay, no zoompan), QC-checked frame from every segment, 14.10s, original synth beat only.
